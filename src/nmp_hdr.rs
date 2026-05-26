@@ -111,7 +111,10 @@ pub enum NmpIdStat {
 #[derive(Debug, Copy, Clone)]
 #[allow(dead_code)]
 pub enum NmpIdConfig {
-    Val = 0,
+    ReadWrite = 0,
+    Delete = 1,
+    Commit = 2,
+    LoadSave = 3,
 }
 
 #[repr(u8)]
